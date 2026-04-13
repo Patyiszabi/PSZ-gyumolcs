@@ -35,7 +35,6 @@ namespace PSZ_gyumolcs
             }
         }
 
-        // 4. feladat: 1Magyar - Most már az Alma, Körte és Szőlő is meg fog jelenni
         private void btnMagyar_Click(object sender, EventArgs e) =>
             ExecuteQuery("SELECT TNév, Ar FROM adatok WHERE Magyar = 1");
 
